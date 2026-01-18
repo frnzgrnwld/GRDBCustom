@@ -1,0 +1,25 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "SQLiteExtensions-arm64-apple-macosx26.0-debug.module": ["<SQLiteExtensions-arm64-apple-macosx26.0-debug.module>"]
+  "main": []
+  "test": []
+default: "main"
+nodes:
+  "/Users/Franz/Code/GRDBCustom/Binary/GRDB.xcframework/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/Franz/Code/GRDBCustom/Sources/SQLiteExtensions/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/Franz/Code/GRDBCustom/Binary/GRDB.xcframework/","/Users/Franz/Code/GRDBCustom/Sources/SQLiteExtensions/","/Users/Franz/Code/GRDBCustom/Package.swift","/Users/Franz/Code/GRDBCustom/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

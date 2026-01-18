@@ -1,0 +1,4 @@
+module SQLiteExtensions {
+    umbrella "/Users/Franz/Code/GRDBCustom/Sources/SQLiteExtensions/include"
+    export *
+}

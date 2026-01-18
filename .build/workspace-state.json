@@ -1,0 +1,31 @@
+{
+  "object" : {
+    "artifacts" : [
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "grdbcustom",
+          "kind" : "root",
+          "location" : "/Users/Franz/Code/GRDBCustom",
+          "name" : "GRDBCustom"
+        },
+        "path" : "/Users/Franz/Code/GRDBCustom/Binary/GRDB.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "GRDB"
+      }
+    ],
+    "dependencies" : [
+
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}
